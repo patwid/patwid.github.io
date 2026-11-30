@@ -14,10 +14,13 @@
           }
           ''
             mkdir -p $out/images
-            render() { resvg --width "$1" --height "$1" "$src" "$2"; }
+            render() { resvg --width "$1" --height "$1" "''${3:-$src}" "$2"; }
 
             cp "$src" $out/favicon.svg
-            render 180 $out/apple-touch-icon.png
+            # iOS applies its own mask and paints transparency black, so the
+            # touch icon stays a full square.
+            sed 's/ rx="[^"]*"//' "$src" > square.svg
+            render 180 $out/apple-touch-icon.png square.svg
             render 512 $out/images/icon.png
 
             for size in 16 32 48; do render $size ico-$size.png; done
