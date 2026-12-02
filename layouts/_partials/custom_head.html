@@ -52,31 +52,18 @@ pre {
   display: block;
 }
 
-/* post lists: one post link per line, grouped under a month heading that is
-   set quieter than the links below it: smaller, italic, not bold. Its
-   margins are in its own smaller em: about 1em of body text above and
-   0.75em below, so it sits nearly centered between two groups while still
-   leaning toward its own */
+/* post lists: one post link per line */
 ul.blog-posts li {
   display: block;
 }
 ul.blog-posts li + li {
   margin-top: 0.5em;
 }
-h2.blog-month {
-  margin: 1.2em 0 0.9em;
-  font-size: 0.85em;
-  font-weight: normal;
-  font-style: italic;
-}
-h2.blog-month + ul.blog-posts {
-  margin-top: 0;
-}
 
 /* home page: no heading over the post list, so set it apart from the
    introduction with some extra space instead */
-.intro + h2.blog-month {
-  margin-top: 3em;
+.intro + ul.blog-posts {
+  margin-top: 2.5em;
 }
 
 /* home page: round, GitHub-like avatar beside the introduction, its top
