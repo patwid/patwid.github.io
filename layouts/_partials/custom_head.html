@@ -52,20 +52,27 @@ pre {
   display: block;
 }
 
-/* post lists: post link on its own line, date below */
+/* post lists: one post link per line, grouped under a month heading that is
+   set as quiet as the dates it replaces: body size, italic, not bold */
 ul.blog-posts li {
   display: block;
 }
-ul.blog-posts li span {
-  display: block;
-}
 ul.blog-posts li + li {
-  margin-top: 1em;
+  margin-top: 0.5em;
+}
+h2.blog-month {
+  margin: 1.75em 0 0.5em;
+  font-size: 1em;
+  font-weight: normal;
+  font-style: italic;
+}
+h2.blog-month + ul.blog-posts {
+  margin-top: 0;
 }
 
 /* home page: no heading over the post list, so set it apart from the
    introduction with some extra space instead */
-.intro + ul.blog-posts {
+.intro + h2.blog-month {
   margin-top: 2.5em;
 }
 

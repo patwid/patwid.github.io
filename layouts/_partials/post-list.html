@@ -1,19 +1,20 @@
-{{- /* post list: title first, date below; expects the pages as context */ -}}
+{{- /* post list: grouped by month, newest first, with the month as a small
+       heading over each group; expects the pages as context */ -}}
+{{ range .GroupByDate "2006-01" }}
+<h2 class="blog-month">
+  <time datetime="{{ .Key }}">{{ (index .Pages 0).Date.Format "January 2006" }}</time>
+</h2>
 <ul class="blog-posts">
-  {{ range . }}
+  {{ range .Pages }}
   <li>
     <a href="{{ .Permalink }}">{{ .Title }}</a>
-    <span>
-      <i>
-        <time datetime='{{ .Date.Format "2006-01-02" }}'>
-          {{ .Date.Format (default "02 Jan, 2006" site.Params.dateFormat) }}
-        </time>
-      </i>
-    </span>
-  </li>
-  {{ else }}
-  <li>
-    No posts yet
   </li>
   {{ end }}
 </ul>
+{{ else }}
+<ul class="blog-posts">
+  <li>
+    No posts yet
+  </li>
+</ul>
+{{ end }}
