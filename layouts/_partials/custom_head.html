@@ -53,7 +53,10 @@ pre {
 }
 
 /* post lists: one post link per line, grouped under a month heading that is
-   set as quiet as the dates it replaces: body size, italic, not bold */
+   set quieter than the links below it: smaller, italic, not bold. Its
+   margins are in its own smaller em: about 1em of body text above and
+   0.75em below, so it sits nearly centered between two groups while still
+   leaning toward its own */
 ul.blog-posts li {
   display: block;
 }
@@ -61,8 +64,8 @@ ul.blog-posts li + li {
   margin-top: 0.5em;
 }
 h2.blog-month {
-  margin: 1.75em 0 0.5em;
-  font-size: 1em;
+  margin: 1.2em 0 0.9em;
+  font-size: 0.85em;
   font-weight: normal;
   font-style: italic;
 }
@@ -73,7 +76,7 @@ h2.blog-month + ul.blog-posts {
 /* home page: no heading over the post list, so set it apart from the
    introduction with some extra space instead */
 .intro + h2.blog-month {
-  margin-top: 2.5em;
+  margin-top: 3em;
 }
 
 /* home page: round, GitHub-like avatar beside the introduction, its top
