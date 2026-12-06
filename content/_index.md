@@ -1,6 +1,5 @@
 +++
 avatar = 'images/icon.png'
-aliases = ['/about/']
 +++
 
 Hi, I'm Patrick. This is where I write about the things I build, break,
