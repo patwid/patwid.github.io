@@ -16,7 +16,7 @@ machines.
 
 This post covers why Syncthing works for me, and then how the NixOS side is
 put together. The flake it lives in is described in
-[One Flake, Seven Machines]({{< relref "nixos-setup.md" >}}).
+[One flake, every machine]({{< relref "nixos-setup.md" >}}).
 
 <!--more-->
 

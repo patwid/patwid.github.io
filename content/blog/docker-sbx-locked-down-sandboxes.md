@@ -1,5 +1,5 @@
 +++
-title = "Running AI Coding Agents in a Locked-Down Sandbox"
+title = "A smaller blast radius for AI agents"
 date = 2026-12-03
 draft = false
 description = "Using Docker sbx sandboxes, declared in an sbxenv.yaml file and a kit, to run AI coding agents with only the workspace mounted, an explicit network allowlist, and credentials injected by a proxy so they never enter the sandbox."

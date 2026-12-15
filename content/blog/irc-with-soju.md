@@ -1,5 +1,5 @@
 +++
-title = "IRC with a Bouncer: soju, senpai and goguma"
+title = "IRC, but modern"
 date = 2026-11-23
 draft = false
 description = "Why I still use IRC, what a bouncer like soju adds, and how mine runs on my NAS, reachable only over my NetBird mesh from senpai on the desktop and goguma on the phone."

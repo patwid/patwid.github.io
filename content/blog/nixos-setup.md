@@ -1,5 +1,5 @@
 +++
-title = "One Flake, Seven Machines: How I Run NixOS at Home and Work"
+title = "One flake, every machine"
 date = 2026-10-19
 draft = false
 description = "A tour of my NixOS setup: a dendritic flake-parts layout, roles from an inventory, wrappers instead of home-manager, sops secrets, VM tests, and hosts that upgrade themselves."

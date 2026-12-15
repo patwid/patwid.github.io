@@ -16,7 +16,7 @@ my mail client, my IRC client and sops.
 
 This post covers why I switched, what the store looks like, and how NixOS puts
 it together. The flake it lives in is described in
-[One Flake, Seven Machines]({{< relref "nixos-setup.md" >}}).
+[One flake, every machine]({{< relref "nixos-setup.md" >}}).
 
 <!--more-->
 

@@ -264,7 +264,7 @@ and from there it's used exactly like an upstream one.
 
 My flake has one file per program, and each file adds its part to whichever
 roles need it (the layout is described in
-[One Flake, Seven Machines]({{< relref "nixos-setup.md" >}})). Wrappers fit that layout without any changes: a program's file names its
+[One flake, every machine]({{< relref "nixos-setup.md" >}})). Wrappers fit that layout without any changes: a program's file names its
 wrapper with `flake.wrappers.<name>`, and its role modules set
 `wrappers.<name>`.
 

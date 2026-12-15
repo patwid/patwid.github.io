@@ -12,7 +12,7 @@ WireGuard mesh is the obvious answer, and there are a few ways to get one
 without managing keys by hand.
 
 This post is about the mesh itself. How it fits into the rest of my NixOS
-setup is in [One Flake, Seven Machines]({{< relref "nixos-setup.md" >}}).
+setup is in [One flake, every machine]({{< relref "nixos-setup.md" >}}).
 
 ## Why NetBird
 
@@ -331,7 +331,7 @@ are open. The other replaces NetBird with a plain WireGuard tunnel on the same
 interface and checks that everything answers over the tunnel, while a VM on the
 "LAN" reaches only ssh and syncthing. How these tests are built from the host
 configurations is described in
-[One Flake, Seven Machines]({{< relref "nixos-setup.md#testing-the-configuration" >}}).
+[One flake, every machine]({{< relref "nixos-setup.md#testing-the-configuration" >}}).
 
 ## When NetBird is down
 
